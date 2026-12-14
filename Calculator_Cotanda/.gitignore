@@ -1,0 +1,11 @@
+# Папки сборки
+out/
+build/
+.vs/
+CMakeFiles/
+CMakeCache.txt
+
+# Служебные файлы Visual Studio
+*.sln
+*.vcxproj*
+*.user
