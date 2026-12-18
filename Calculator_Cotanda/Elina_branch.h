@@ -1,8 +1,7 @@
-#ifndef OPERATIONS_H
-#define OPERATIONS_H
+#ifndef ELINA_BRANCH_H
+#define ELINA_BRANCH_H
 
 double apply(double res, char op, double num, bool& ok);
-
 bool applyUnary(double res, char op, double& out);
 
 #endif

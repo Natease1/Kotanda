@@ -1,12 +1,15 @@
 ﻿#include "Calculator_Cotanda.h"
-#include "operations.h"
+#include "Elina_branch.h"
 #include "History.h"
 #include "input.h"
+#include <windows.h>
 #include <iostream>
 
 using namespace std;
 
 int main() {
+    SetConsoleOutputCP(CP_UTF8); // 65001
+    SetConsoleCP(CP_UTF8);
     History hist;
 
     cout << "=== Калькулятор ===\n";

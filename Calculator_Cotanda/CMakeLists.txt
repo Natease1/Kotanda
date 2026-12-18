@@ -11,11 +11,16 @@ endif()
 
 project ("Calculator_Cotanda")
 
+if (MSVC)
+    add_compile_options("/utf-8")
+endif()
+
 # Добавьте источник в исполняемый файл этого проекта.
 add_executable (Calculator_Cotanda "Calculator_Cotanda.cpp" "Elina_branch.cpp" "History.cpp" "input.cpp")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET Calculator_Cotanda PROPERTY CXX_STANDARD 20)
 endif()
+
 
 # TODO: Добавьте тесты и целевые объекты, если это необходимо.
